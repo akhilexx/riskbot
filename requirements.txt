@@ -1,0 +1,40 @@
+# Core
+python-dotenv==1.0.0
+pyyaml==6.0.1
+requests==2.31.0
+
+# LLM APIs
+anthropic==0.25.0
+openai==1.12.0
+
+# Trading/Broker APIs
+MetaTrader5==5.0.45
+python-binance==1.0.19
+
+# Web Automation (for screenshots)
+selenium==4.15.0
+playwright==1.40.0
+webdriver-manager==4.0.1
+pillow==10.1.0
+
+# Notifications
+python-telegram-bot==20.7
+twilio==8.11.0
+
+# Scheduling
+schedule==1.2.0
+APScheduler==3.10.4
+
+# Data handling
+pandas==2.1.4
+numpy==1.26.2
+
+# Utilities
+pytz==2023.3
+python-dateutil==2.8.2
+
+# Logging
+loguru==0.7.2
+
+# Image processing
+opencv-python==4.8.1.78 
